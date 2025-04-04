@@ -35,4 +35,6 @@ Steps:
 
 * Combine all TXT files and use MS-WORLD to edit and correct them.
 
+* Please, following the instructions in the README file.
+
 
